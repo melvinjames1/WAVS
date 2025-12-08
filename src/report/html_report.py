@@ -38,5 +38,5 @@ def generate_html(report, target):
     parts.append('<h3>Open Ports</h3>')
     parts.append(f"<p>{report.get('open_ports')}</p>")
 
-    html = '<html><head><meta charset="utf-8"><title>Scan Report</title></head><body>' + '\n'.join(parts) + '</body></html>'
+    html = '<html><head><meta charset="utf-8"><title>Scan Report</title><link rel="stylesheet" href="style.css"></head><body>' + '\n'.join(parts) + '</body></html>'
     return html
